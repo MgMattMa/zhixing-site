@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知行合一 · 隐私政策 / Privacy Policy</title>
+<meta name="description" content="知行合一如何处理你的数据。">
+<style>
+  :root {
+    --paper: #F5F2EA; --raised: #FCFAF5; --ink: #201E1A; --ink2: #4C483F;
+    --ink3: #6F6A5D; --line: #DED8CA; --red: #9A3B27;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #161712; --raised: #1E201A; --ink: #EFEAE0; --ink2: #CBC4B4;
+      --ink3: #9D9687; --line: #2E302A; --red: #E79483;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 17px/1.75 -apple-system, BlinkMacSystemFont, "PingFang SC",
+          "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    padding: 0 20px 96px;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  header { padding: 56px 0 20px; border-bottom: 1px solid var(--line); }
+  .kicker { font-size: 13px; letter-spacing: .12em; color: var(--ink3); margin: 0 0 12px; }
+  h1 { font-size: 32px; line-height: 1.28; margin: 0 0 10px; letter-spacing: -.01em; }
+  .meta { font-size: 14px; color: var(--ink3); margin: 0; }
+  nav { display: flex; gap: 14px; margin: 18px 0 0; font-size: 15px; }
+  h2 { font-size: 21px; margin: 46px 0 10px; padding-top: 6px; border-top: 1px solid var(--line); }
+  h3 { font-size: 17px; margin: 26px 0 6px; }
+  p, li { color: var(--ink2); }
+  ul { padding-left: 1.2em; }
+  li { margin: 4px 0; }
+  a { color: var(--red); text-underline-offset: 3px; }
+  strong { color: var(--ink); }
+  .lead {
+    background: var(--raised); border: 1px solid var(--line);
+    border-radius: 14px; padding: 18px 20px; margin: 22px 0 8px;
+  }
+  .lead p { margin: 0; color: var(--ink); }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--ink3); font-weight: 600; font-size: 13px; letter-spacing: .04em; }
+  .en { border-top: 3px double var(--line); margin-top: 64px; padding-top: 8px; }
+  footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line);
+           font-size: 14px; color: var(--ink3); }
+  @media (max-width: 480px) { h1 { font-size: 26px; } body { padding-left: 16px; padding-right: 16px; } }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <p class="kicker">知行合一 · ZHIXING</p>
+  <h1>隐私政策 / Privacy Policy</h1>
+  <p class="meta">生效日期 / Effective: 2026-12-08 · 版本 / Version 1.0</p>
+  <nav>
+    <a href="#zh">中文</a>
+    <a href="#en">English</a>
+  </nav>
+</header>
+
+<!-- ================= 中文 ================= -->
+<section id="zh">
+
+<div class="lead">
+  <p><strong>一句话版本：</strong>你的任务、日程、聊天记录都存在你自己的手机上。只有当你主动使用 AI 功能时，你发出去的那一段内容会经过我们的服务器转发给 AI 模型服务商，用完即弃，我们不在服务器上保存。没有账号，没有广告，不追踪。</p>
+</div>
+
+<p>「知行合一」由 XingYuanMa Technology Co., Ltd.（以下简称「我们」）开发并运营。这份政策说明我们处理哪些数据、为什么处理、存在哪里，以及你可以怎么控制它。</p>
+
+<h2>一、我们收集什么</h2>
+
+<h3>1. 存在你手机上的数据（我们不接触）</h3>
+<p>以下数据由 iOS 保存在本机（SwiftData 数据库和 App Group 共享容器），我们无法读取、无法访问、也无法备份：任务树与备注、日历排期与提醒、AI 对话记录、复盘记录、小组件快照、App 偏好设置。</p>
+<p><strong>删除方式：</strong>删除本 App，这些数据一并删除。v1.0 没有 iCloud 同步，也没有云端副本，删了就是删了。</p>
+
+<h3>2. 使用 AI 功能时发送出去的数据</h3>
+<p>只有当你<strong>主动</strong>发起一次 AI 对话或复盘时，以下内容会离开你的设备：你输入或口述的文字、当前任务及其所在分支的标题与状态（用于提供上下文）、你主动附上的照片（压缩后）或文档文本。</p>
+<p><strong>数据流向：</strong>你的手机 → 我们的代理服务器 → AI 模型服务商（火山引擎方舟）。服务器只做转发，<strong>不写入数据库、不保存请求内容</strong>；一次请求在内存中最多保留 30 分钟（用于流式输出的断线重试），之后自动清除。</p>
+<p><strong>联网搜索：</strong>对话界面的「联网」开关默认开启。开启时，模型服务商会根据你的问题检索公开网页并总结。检索由服务商完成，我们不保存检索词或结果。</p>
+
+<h3>3. 服务器日志</h3>
+<p>我们的代理服务器记录：请求时间、来源 IP、是否成功、耗时、数据量。<strong>不记录请求正文</strong>。日志仅用于排查故障和防止滥用，最多保留 14 天。</p>
+
+<h3>4. 语音识别</h3>
+<p>语音输入使用 Apple 的语音识别（在线模式，中文更准）。录音和转写由 Apple 处理，适用 <a href="https://www.apple.com/legal/privacy/">Apple 的隐私政策</a>。我们只收到转写后的文字，不接收、不保存音频。</p>
+
+<h3>5. 系统日历</h3>
+<p>经你授权后，App 可读取系统日历以在月历中显示已有日程，并且<strong>只会创建和修改一个名为「知行合一」的专属日历</strong>。你其他日历中的内容不会被修改。授权可随时在系统设置中关闭。</p>
+
+<h3>6. 我们不收集的</h3>
+<p>不要求注册，不收集姓名、手机号、邮箱、位置、通讯录、健康数据；不读取整个照片库（只读取你主动选中的那一张）；不使用 IDFA，不做跨 App 追踪，不接入广告或分析 SDK；不向第三方出售或共享你的数据用于营销。</p>
+
+<h2>二、我们为什么处理这些数据</h2>
+<table>
+  <tr><th>数据</th><th>用途</th><th>依据</th></tr>
+  <tr><td>本机任务与日程</td><td>提供 App 核心功能</td><td>履行服务</td></tr>
+  <tr><td>发送给 AI 的内容</td><td>生成回复、修改建议、复盘问题</td><td>你的主动操作（同意）</td></tr>
+  <tr><td>服务器日志</td><td>排障、防滥用</td><td>正当利益</td></tr>
+</table>
+<p>我们<strong>不会</strong>把你的内容用于训练模型，也不会用于广告投放。</p>
+
+<h2>三、第三方</h2>
+<table>
+  <tr><th>第三方</th><th>角色</th><th>涉及数据</th></tr>
+  <tr><td>火山引擎方舟<br>Volcengine Ark</td><td>AI 模型服务商</td><td>你发送的文字、图片、上下文</td></tr>
+  <tr><td>Apple</td><td>语音识别、系统日历、App 分发</td><td>录音、日历数据</td></tr>
+</table>
+<p>由于 AI 服务商的服务器位于中国大陆，你使用 AI 功能时，相关内容会被传输到中国大陆处理。如果你不希望数据出境，请不要使用 AI 功能——任务管理、日历、提醒、小组件都可以完全离线使用。</p>
+
+<h2>四、数据保留</h2>
+<ul>
+  <li>本机数据：直到你删除 App 或手动删除内容</li>
+  <li>服务器请求内容：不落盘，内存中最多 30 分钟</li>
+  <li>服务器日志：最多 14 天</li>
+</ul>
+
+<h2>五、安全</h2>
+<p>App 与服务器之间使用 HTTPS（TLS 1.2+）加密传输；App 内不包含 AI 服务商的 API Key，密钥只存在于我们的服务器上；服务器不保存对话内容，因此即使服务器被入侵，也拿不到你的历史对话。没有任何系统能保证绝对安全，发现安全问题我们会尽快修复并在支持页公告。</p>
+
+<h2>六、未成年人</h2>
+<p>本 App 不是专门面向 13 岁以下儿童设计的产品，我们不会主动收集儿童的个人信息。如果你未满 18 岁，请在监护人知情的情况下使用 AI 功能，并注意不要向 AI 发送身份证号、住址、银行信息等敏感内容。</p>
+
+<h2>七、你的权利</h2>
+<p>由于没有账号系统，绝大部分数据只存在于你的设备上，你直接就能控制：</p>
+<ul>
+  <li><strong>查看</strong>：所有内容都在 App 内可见</li>
+  <li><strong>修改 / 删除单条</strong>：在 App 内直接操作</li>
+  <li><strong>全部删除</strong>：删除 App</li>
+  <li><strong>关闭 AI</strong>：不使用对话和复盘，App 其余部分完全离线可用</li>
+  <li><strong>关闭联网搜索</strong>：对话界面右上角的地球图标</li>
+  <li><strong>撤回权限</strong>：系统设置 → 知行合一</li>
+</ul>
+<p>如果你认为我们持有你的数据（例如服务器日志中的 IP），可以发邮件要求查询或删除，我们会在 30 天内答复。</p>
+
+<h2>八、政策变更</h2>
+<p>如果数据处理方式有实质变化（例如加入 iCloud 同步、账号系统、崩溃统计），我们会在 App 内提示并更新本页，重大变更会重新征求同意。</p>
+
+<h2>九、联系我们</h2>
+<p>邮箱：<strong>1592667610@qq.com</strong><br>开发者：XingYuanMa Technology Co., Ltd.<br>我们通常在 3 个工作日内回复。</p>
+
+</section>
+
+<!-- ================= English ================= -->
+<section id="en" class="en">
+
+<header>
+  <p class="kicker">ZHIXING · 知行合一</p>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective: December 8, 2026 · Version 1.0</p>
+</header>
+
+<div class="lead">
+  <p><strong>In one paragraph:</strong> your tasks, schedules, and chat history are stored on your own iPhone. Only when you actively use an AI feature does the content you send pass through our proxy server to an AI model provider — it is not retained. No accounts, no ads, no profiling, no tracking.</p>
+</div>
+
+<p>Zhixing is developed and operated by XingYuanMa Technology Co., Ltd. This policy explains what data we handle, why, where it is stored, and how you can control it.</p>
+
+<h2>1. Data stored on your device (we never see it)</h2>
+<p>Stored locally by iOS (SwiftData and an App Group container): task tree and notes, calendar scheduling and reminders, AI conversation history, reviews, widget snapshots, app preferences. We cannot read, access, or back it up. Deleting the App deletes all of it; there is no cloud copy in v1.0.</p>
+
+<h2>2. Data sent when you use AI features</h2>
+<p>Only when you actively start a conversation or review: text you type or dictate, the current task and its branch as context, and any photo (compressed) or document text you attach.</p>
+<p><strong>Flow:</strong> your device → our proxy server → AI model provider (Volcengine Ark). The proxy only forwards; it does <strong>not</strong> write requests to a database. A request stays in memory for at most 30 minutes, then is discarded.</p>
+<p><strong>Web search:</strong> the toggle in chat is on by default. When on, the model provider retrieves and summarizes public web pages. We do not store the queries or results.</p>
+
+<h2>3. Server logs</h2>
+<p>Our proxy logs request time, source IP, success/failure, duration, and byte counts. <strong>Request bodies are not logged.</strong> Logs are used only for debugging and abuse prevention, retained at most 14 days.</p>
+
+<h2>4. Speech recognition</h2>
+<p>Dictation uses Apple's speech recognition (online mode). Audio and transcription are handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. We receive only the transcribed text, never the audio.</p>
+
+<h2>5. Calendar</h2>
+<p>With your permission, the App reads your calendars to display existing events, and <strong>creates and modifies only one dedicated calendar named "知行合一"</strong>. Your other calendars are never modified.</p>
+
+<h2>6. What we do NOT collect</h2>
+<p>No account, name, phone number, email, location, contacts, health data, or full photo library access. No IDFA, no cross-app tracking, no advertising or analytics SDKs. We never sell or share your data for marketing.</p>
+
+<h2>7. Why we process data</h2>
+<table>
+  <tr><th>Data</th><th>Purpose</th><th>Basis</th></tr>
+  <tr><td>On-device tasks and schedules</td><td>Core functionality</td><td>Performance of service</td></tr>
+  <tr><td>Content sent to AI</td><td>Generate replies and proposals</td><td>Your action (consent)</td></tr>
+  <tr><td>Server logs</td><td>Debugging, abuse prevention</td><td>Legitimate interest</td></tr>
+</table>
+<p>We do <strong>not</strong> use your content to train models or for advertising.</p>
+
+<h2>8. Third parties</h2>
+<table>
+  <tr><th>Third party</th><th>Role</th><th>Data</th></tr>
+  <tr><td>Volcengine Ark</td><td>AI model provider</td><td>Text, images, context you send</td></tr>
+  <tr><td>Apple</td><td>Speech, Calendar, distribution</td><td>Audio, calendar data</td></tr>
+</table>
+<p>The AI provider's servers are in mainland China. If you use AI features, related content is transferred there for processing. If you prefer that data not leave your region, simply do not use AI features — task management, calendar, reminders and widgets work fully offline.</p>
+
+<h2>9. Retention</h2>
+<ul>
+  <li>On-device data: until you delete it or the App</li>
+  <li>Request content on our server: at most 30 minutes in memory</li>
+  <li>Server logs: at most 14 days</li>
+</ul>
+
+<h2>10. Security</h2>
+<p>HTTPS (TLS 1.2+) between the App and our server. The App never contains the AI provider's API key. Since the server does not store conversations, a server breach cannot expose your history.</p>
+
+<h2>11. Children</h2>
+<p>The App is not designed for children under 13 and we do not knowingly collect their personal information. If you are under 18, please use AI features with a guardian's knowledge and never send ID numbers, addresses, or financial details to the AI.</p>
+
+<h2>12. Your rights</h2>
+<p>Almost all data lives on your device: view it in the App, edit or delete it there, delete everything by deleting the App, disable AI, disable web search, or revoke permissions in Settings. To request access to or deletion of anything we may hold, email us and we will respond within 30 days.</p>
+
+<h2>13. Changes</h2>
+<p>If our practices change materially, we will notify you in the App and update this page.</p>
+
+<h2>14. Contact</h2>
+<p>Email: <strong>1592667610@qq.com</strong><br>Developer: XingYuanMa Technology Co., Ltd.<br>We usually reply within 3 business days.</p>
+
+</section>
+
+<footer>
+  <p>© 2026 XingYuanMa Technology Co., Ltd. · <a href="index.html">支持 / Support</a></p>
+</footer>
+
+</main>
+</body>
+</html>
