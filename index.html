@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知行合一 · 支持</title>
+<meta name="description" content="知行合一的帮助与常见问题。任务树、日历、AI 对话、小组件问题都在这里。">
+<style>
+  :root {
+    --paper: #F5F2EA; --raised: #FCFAF5; --ink: #201E1A; --ink2: #4C483F;
+    --ink3: #6F6A5D; --line: #DED8CA; --red: #9A3B27; --bamboo: #3F4C46;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #161712; --raised: #1E201A; --ink: #EFEAE0; --ink2: #CBC4B4;
+      --ink3: #9D9687; --line: #2E302A; --red: #E79483; --bamboo: #C3D2C9;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 17px/1.75 -apple-system, BlinkMacSystemFont, "PingFang SC",
+          "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    padding: 0 20px 96px;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  header { padding: 56px 0 8px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+  .kicker { font-size: 13px; letter-spacing: .12em; color: var(--ink3); margin: 0 0 12px; }
+  h1 { font-size: 34px; line-height: 1.25; margin: 0 0 12px; letter-spacing: -.01em; }
+  .lede { font-size: 18px; color: var(--ink2); margin: 0 0 28px; }
+  h2 { font-size: 20px; margin: 44px 0 12px; letter-spacing: -.005em; }
+  h3 { font-size: 17px; margin: 28px 0 6px; }
+  p, li { color: var(--ink2); }
+  ul { padding-left: 1.2em; }
+  li { margin: 4px 0; }
+  a { color: var(--red); text-underline-offset: 3px; }
+  .card {
+    background: var(--raised); border: 1px solid var(--line);
+    border-radius: 14px; padding: 20px 22px; margin: 20px 0;
+  }
+  .card p:first-child { margin-top: 0; }
+  .card p:last-child { margin-bottom: 0; }
+  .mail { font-weight: 600; color: var(--ink); }
+  .meta { font-size: 14px; color: var(--ink3); }
+  footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line);
+           font-size: 14px; color: var(--ink3); }
+  @media (max-width: 480px) { h1 { font-size: 28px; } body { padding-left: 16px; padding-right: 16px; } }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <p class="kicker">知行合一 · ZHIXING</p>
+  <h1>支持与常见问题</h1>
+  <p class="lede">一个 AI 当项目管家的长线决策规划 App。</p>
+</header>
+
+<div class="card">
+  <p><strong>联系我们</strong></p>
+  <p>出问题了、有建议、想加功能：<span class="mail">1592667610@qq.com</span></p>
+  <p class="meta">通常 3 个工作日内回复。反馈问题时请附上机型、iOS 版本、你当时在哪个板块、截图，会快很多。</p>
+</div>
+
+<h2>常见问题</h2>
+
+<h3>我的数据存在哪里？换手机怎么办？</h3>
+<p>所有任务、日程、对话都只存在这台 iPhone 上，我们没有服务器副本，也读不到。</p>
+<p><strong>换手机：</strong>用 iCloud 或电脑备份整机迁移，App 数据会跟着走。v1.0 还没有独立的 iCloud 同步，所以<strong>不要只删 App 再重装</strong>——那会把数据一起删掉。</p>
+
+<h3>怎么彻底删除我的数据？</h3>
+<p>删除 App 即可，本机数据、小组件快照、聊天记录会一并清除。我们服务器上没有你的数据可以删。</p>
+
+<h3>AI 说「连接失败」怎么办？</h3>
+<ul>
+  <li>确认手机能正常上网，Wi-Fi 和流量各试一次</li>
+  <li>等 30 秒再发一次——模型排队时偶尔会超时</li>
+  <li>关掉「深度思考」再试，响应会快很多</li>
+  <li>还不行就是服务在维护，稍后再试</li>
+</ul>
+<p>AI 不可用的时候，任务树、日历、提醒、小组件全都照常工作——这些功能完全离线。</p>
+
+<h3>AI 为什么有时候答得不对？</h3>
+<p>AI 是辅助，不是权威。它会看错任务层级、提出你不想要的改动，所以每次改树之前都会先把方案列出来给你确认，你可以「全部接受 / 逐条选择 / 先不改」。</p>
+<p>AI 生成的内容可能有错误，涉及升学、医疗、法律、财务的决定请自己核实。</p>
+
+<h3>语音输入用的什么？录音会被存下来吗？</h3>
+<p>用 Apple 的语音识别（在线模式，中文更准）。音频由 Apple 处理，我们只拿到转写后的文字，不接收也不保存录音。</p>
+
+<h3>为什么日历里多了一个叫「知行合一」的日历？</h3>
+<p>App 只会往这一个专属日历里写东西，不会碰你其他日历。不想要了：在系统日历里删掉这个日历，或者在「设置 → 知行合一 → 日历」里关掉权限。</p>
+
+<h3>小组件不刷新？</h3>
+<p>iOS 自己决定小组件什么时候刷新，通常几分钟到半小时一次。打开 App 一次会立刻推一次最新快照。跨过 0 点时小组件会显示「昨天的清单」，这是正常行为。</p>
+
+<h3>有没有账号？能不能多设备同步？</h3>
+<p>v1.0 没有账号，也不需要登录。多设备同步（iCloud）在路线图上，还没做。</p>
+
+<h3>收费吗？</h3>
+<p>目前免费，没有内购、没有广告、没有订阅。</p>
+
+<footer>
+  <p><a href="privacy.html">隐私政策 / Privacy Policy</a></p>
+  <p>© 2026 XingYuanMa Technology Co., Ltd.</p>
+</footer>
+
+</main>
+</body>
+</html>
